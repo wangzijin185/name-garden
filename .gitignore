@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env.local
+.env.*.local
+supabase/.branches/
+supabase/.temp/
+supabase/functions/.env
+*.log
+*.private.json

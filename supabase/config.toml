@@ -1,0 +1,2 @@
+[functions.garden-api]
+verify_jwt = false
